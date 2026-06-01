@@ -1,0 +1,16 @@
+[
+  {
+    "file": "results\\manual_right.png",
+    "tag": "right (expected y=1)",
+    "p_right": 0.6979897022247314,
+    "threshold": 0.23,
+    "y_pred": 1
+  },
+  {
+    "file": "results\\manual_non_right.png",
+    "tag": "non-right (expected y=0)",
+    "p_right": 0.6577931642532349,
+    "threshold": 0.23,
+    "y_pred": 1
+  }
+]
